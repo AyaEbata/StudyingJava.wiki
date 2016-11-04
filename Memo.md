@@ -5,7 +5,7 @@ public class FeelConst {
     public static final int FEEL_INTERVAL_MS = 10000;
 }
 ```
-↑みたいに、ただ別クラスを作ってそこに入れるわけじゃなくて、クラス本体を`final`にすると、継承で(`extends`)きなくなる。
+↑みたいに、ただ別クラスを作ってそこに入れるわけじゃなくて、クラス本体を`final`にすると、継承(`extends`)できなくなる。
 ```java
 public final class FeelConst {
     public static final int FEEL_START_MS = 0;
