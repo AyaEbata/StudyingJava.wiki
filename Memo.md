@@ -13,7 +13,7 @@ public final class FeelConst {
 }
 ```
 ユーティリティクラスなどはインスタンス化を不可能にするためにprivateコンストラクタを実装する。
-そうすると、インスタンス(`FeelConst const = new FeelConst();`)を作れなくなる。
+そうすると、インスタンス(`FeelConst feelConst = new FeelConst();`)を作れなくなる。
 ```java
 private FeelConst() {
     // 中身は空
