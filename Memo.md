@@ -5,20 +5,21 @@ public class FeelConst {
     public static final int FEEL_INTERVAL_MS = 10000;
 }
 ```
-↑みたいに、ただ別クラスを作ってそこに入れるわけじゃなくて、クラス本体をfinalにする。
+↑みたいに、ただ別クラスを作ってそこに入れるわけじゃなくて、クラス本体を`final`にすると、継承で(`extends`)きなくなる。
 ```java
 public final class FeelConst {
-    public static int FEEL_START_MS = 0;
-    public static int FEEL_INTERVAL_MS = 10000;
+    public static final int FEEL_START_MS = 0;
+    public static final int FEEL_INTERVAL_MS = 10000;
 }
 ```
 ユーティリティクラスなどはインスタンス化を不可能にするためにprivateコンストラクタを実装する。
+そうすると、インスタンス(`FeelConst const = new FeelConst();`)を作れなくなる。
 ```java
 private FeelConst() {
     // 中身は空
 }
 ```
-そうすることで、インスタンス(`FeelConst const = new FeelConst();`)を作ったり継承ができなくなって、FeelConstクラスのインスタンスはアプリ内で1つのみになる。
+FeelConstクラスのインスタンスはアプリ内で1つのみになる。
 
 ## シングルトン
 // 後で追記
