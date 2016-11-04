@@ -42,4 +42,7 @@ switch (feel) {
 の場合、`WAAI`と`SHOBOON`をenumにしちゃうとgood。
 
 ## API Keyの外部化
+- API Keyをコミットしたくないため
+- API Keyが変更になった場合もソースコード修正しなくても変更できるようにするため
+
 // 後で追記
