@@ -50,3 +50,18 @@ switch (feel) {
 1. 画面から入力したAPI Keyをセットして使うようにする
 2. ビルド時にJava環境変数で渡す
 3. 外部のプロパティファイルなどから読み込む
+
+### 外部のプロパティファイルなどから読み込む場合
+例えば、  
+**/src/main/resources/config/application.yml**に、
+```yml
+javajo:
+    cocorobo:
+        apiKey: user
+```
+とか書いて、
+```java
+@Value("${javajo.cocorobo.apiKey}")
+private String API_KEY;
+```
+で渡す。とか。
