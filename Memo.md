@@ -12,7 +12,7 @@ public final class FeelConst {
     public static final int FEEL_INTERVAL_MS = 10000;
 }
 ```
-ユーティリティクラスなどはインスタンス化を不可能にするためにprivateコンストラクタを実装する。（シングルトン）
+ユーティリティクラスなどはインスタンス化を不可能にするためにprivateコンストラクタを実装する。（シングルトン）  
 そうすると、インスタンス(`FeelConst feelConst = new FeelConst();`)を作れなくなる。
 ```java
 private FeelConst() {
